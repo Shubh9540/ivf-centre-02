@@ -1,0 +1,549 @@
+{
+  "common": {
+    "theme": {
+      "fontFamily": "Manrope",
+      "displayFontFamily": "Fraunces"
+    },
+    "TopBar": {
+      "address": "123 Main St, New York, NY, USA",
+      "hours": "Mon – Fri: 8:00 am – 5:30 pm",
+      "phone": "+1 00000 00000",
+      "phoneHref": "tel:+10000000000",
+      "socialLinks": [
+        {
+          "id": "h-ig",
+          "platform": "instagram",
+          "label": "Instagram",
+          "href": "https://instagram.com"
+        },
+        {
+          "id": "h-fb",
+          "platform": "facebook",
+          "label": "Facebook",
+          "href": "https://facebook.com"
+        },
+        {
+          "id": "h-li",
+          "platform": "linkedin",
+          "label": "LinkedIn",
+          "href": "https://linkedin.com"
+        }
+      ]
+    },
+    "Footer": {
+      "logo": "/images/concevia-logo.webp",
+      "logoAlt": "Concevia Fertility Center",
+      "address": "123 Main St, New York, NY, USA",
+      "hours": "Mon – Fri: 8:00 am – 5:30 pm | Sat: 9:00 am – 1:00 pm",
+      "phone": "+1 00000 00000",
+      "phoneHref": "tel:+10000000000",
+      "email": "info@xyz.com",
+      "emailHref": "mailto:info@xyz.com",
+      "quickLinksTitle": "Clinic",
+      "quickLinks": [
+        {
+          "id": "fl-home",
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "id": "fl-about",
+          "label": "About Our Clinic",
+          "href": "/#about"
+        },
+        {
+          "id": "fl-why",
+          "label": "Why Choose Us",
+          "href": "/#why-us"
+        },
+        {
+          "id": "fl-outcomes",
+          "label": "Success Rates",
+          "href": "/#outcomes"
+        },
+        {
+          "id": "fl-reviews",
+          "label": "Patient Reviews",
+          "href": "/#testimonials"
+        },
+        {
+          "id": "fl-faq",
+          "label": "Common Questions",
+          "href": "/#faq"
+        },
+        {
+          "id": "fl-contact",
+          "label": "Book a Visit",
+          "href": "/#contact"
+        }
+      ],
+      "newsletterTitle": "Practical fertility guides and clinic updates, sent once a month.",
+      "newsletterPlaceholder": "Your email address",
+      "newsletterButton": "Subscribe",
+      "socialLinks": [
+        {
+          "id": "soc-ig",
+          "platform": "instagram",
+          "label": "Instagram",
+          "href": "https://instagram.com"
+        },
+        {
+          "id": "soc-fb",
+          "platform": "facebook",
+          "label": "Facebook",
+          "href": "https://facebook.com"
+        },
+        {
+          "id": "soc-li",
+          "platform": "linkedin",
+          "label": "LinkedIn",
+          "href": "https://linkedin.com"
+        },
+        {
+          "id": "soc-yt",
+          "platform": "youtube",
+          "label": "YouTube",
+          "href": "https://youtube.com"
+        }
+      ],
+      "copyright": "© 2026 Concevia Fertility Center. All Rights Reserved.",
+      "poweredByPrefix": "Powered By",
+      "poweredByLabel": "Lestow",
+      "poweredByHref": "https://lestow.com/"
+    }
+  },
+  "categories": {
+    "IvfCentre": {
+      "sections": {
+        "Header": {
+          "variants": {
+            "IvfCentreHeader3": {
+              "logo": "/images/concevia-logo.webp",
+              "logoAlt": "Concevia Fertility Center",
+              "navLinks": [
+                {
+                  "id": "nav-about",
+                  "label": "About Us",
+                  "href": "/#about"
+                },
+                {
+                  "id": "nav-why",
+                  "label": "Why Us",
+                  "href": "/#why-us"
+                },
+                {
+                  "id": "nav-results",
+                  "label": "Success Rates",
+                  "href": "/#outcomes"
+                },
+                {
+                  "id": "nav-services",
+                  "label": "Services",
+                  "href": "/#services"
+                },
+                {
+                  "id": "nav-care",
+                  "label": "Care Programs",
+                  "href": "/#features"
+                },
+                {
+                  "id": "nav-testimonials",
+                  "label": "Reviews",
+                  "href": "/#testimonials"
+                },
+                {
+                  "id": "nav-donor",
+                  "label": "Egg Donation",
+                  "href": "/#donor"
+                },
+                {
+                  "id": "nav-faq",
+                  "label": "FAQ",
+                  "href": "/#faq"
+                }
+              ],
+              "ctaLabel": "Book a Visit",
+              "ctaHref": "/#contact",
+              "mobileMenuLabel": "Open menu",
+              "closeMenuLabel": "Close menu"
+            }
+          }
+        },
+        "Hero": {
+          "variants": {
+            "IvfCentreHero3": {
+              "badge": "CONCEVIA FERTILITY CENTER",
+              "titlePrefix": "Your path to",
+              "titleHighlight": "parenthood",
+              "titleSuffix": "starts here",
+              "subtitle": "Honest medical guidance, calm care, and steady support at every step.",
+              "ctaLabel": "Schedule a Visit",
+              "ctaHref": "/#contact",
+              "phoneLabel": "+1 00000 00000",
+              "phoneHref": "tel:+10000000000",
+              "image": "/images/hero-bg.jpg",
+              "imageAlt": "Couple standing together by a sunlit window at home",
+              "journeyTitle": "Begin your fertility care",
+              "journeyCards": [
+                {
+                  "id": "jc-female",
+                  "icon": "female",
+                  "title": "Women's fertility checkup",
+                  "linkLabel": "Start now",
+                  "href": "/#services"
+                },
+                {
+                  "id": "jc-male",
+                  "icon": "male",
+                  "title": "Men's fertility testing",
+                  "linkLabel": "Start now",
+                  "href": "/#services"
+                },
+                {
+                  "id": "jc-couples",
+                  "icon": "couples",
+                  "title": "Couples genetic screening",
+                  "linkLabel": "Start now",
+                  "href": "/#services"
+                }
+              ]
+            }
+          }
+        },
+        "AboutUs": {
+          "variants": {
+            "IvfCentreAboutUs3": {
+              "eyebrow": "About the clinic",
+              "titlePrefix": "A private",
+              "titleHighlight": "fertility and IVF clinic",
+              "titleSuffix": "built around real people",
+              "description": "Trying to have a baby can feel overwhelming when every appointment feels rushed. At Concevia, you meet the same doctor from your first blood test through transfer day. Our embryology lab sits right down the hall, and we explain your options in plain English so you never leave guessing.",
+              "ctaLabel": "Find out more",
+              "ctaHref": "/#why-us",
+              "image": "/images/about-clinic.jpg",
+              "imageAlt": "Fertility doctor speaking warmly with a couple in a sunlit consultation room"
+            }
+          }
+        },
+        "WhyChooseUs": {
+          "variants": {
+            "IvfCentreWhyChooseUs3": {
+              "titlePrefix": "Why families trust",
+              "titleHighlight": "Concevia",
+              "titleSuffix": "fertility center",
+              "items": [
+                {
+                  "id": "wc-1",
+                  "text": "One dedicated physician oversees your entire cycle from start to finish"
+                },
+                {
+                  "id": "wc-2",
+                  "text": "On-site embryology lab with continuous time-lapse monitoring"
+                },
+                {
+                  "id": "wc-3",
+                  "text": "Clear upfront pricing with zero surprise lab or medication fees"
+                },
+                {
+                  "id": "wc-4",
+                  "text": "Same-week initial consultations and morning bloodwork hours"
+                },
+                {
+                  "id": "wc-5",
+                  "text": "Supportive nursing team you can message directly between visits"
+                },
+                {
+                  "id": "wc-6",
+                  "text": "Evidence-based protocols tailored to your age and lab results"
+                }
+              ],
+              "image": "/images/why-choose.jpg",
+              "imageAlt": "Mother holding her newborn baby's hand in soft morning light"
+            }
+          }
+        },
+        "Services": {
+          "variants": {
+            "IvfCentreServices3": {
+              "title": "Our services",
+              "tabs": [
+                {
+                  "id": "tab-consult",
+                  "icon": "consult",
+                  "label": "Consultation & testing",
+                  "heading": "Clear answers before choosing any treatment",
+                  "description": "Your first visit includes a full hormone panel, ultrasound scan, and semen analysis review. We walk through what is working well, what needs support, and whether simple timing, IUI, or IVF makes the most sense for you.",
+                  "ctaLabel": "Book a consultation",
+                  "ctaHref": "/#contact",
+                  "image": "/images/service-consult.jpg",
+                  "imageAlt": "Fertility specialist reviewing ultrasound scan with patient"
+                },
+                {
+                  "id": "tab-ivf",
+                  "icon": "ivf",
+                  "label": "IVF & ICSI treatment",
+                  "heading": "Gentle stimulation and careful lab culture",
+                  "description": "We adjust medication doses day by day based on how your body responds, avoiding one-size-fits-all protocols. Inside our clean-air embryology suite, every embryo is tracked closely until it is ready for transfer.",
+                  "ctaLabel": "Ask about IVF",
+                  "ctaHref": "/#contact",
+                  "image": "/images/service-ivf.jpg",
+                  "imageAlt": "Embryologist examining cells under a microscope in a modern lab"
+                },
+                {
+                  "id": "tab-screening",
+                  "icon": "screening",
+                  "label": "Embryo screening",
+                  "heading": "Genetic testing for peace of mind",
+                  "description": "Preimplantation genetic testing (PGT-A and PGT-M) checks embryos for chromosomal balance before transfer. This helps lower miscarriage risk and gives couples carrying known genetic traits a safer path forward.",
+                  "ctaLabel": "Learn more",
+                  "ctaHref": "/#contact",
+                  "image": "/images/about-clinic.jpg",
+                  "imageAlt": "Doctor discussing genetic screening results with a couple"
+                },
+                {
+                  "id": "tab-freezing",
+                  "icon": "preservation",
+                  "label": "Egg & embryo freezing",
+                  "heading": "Keep your future options open",
+                  "description": "Whether you are focusing on your career, waiting for the right time, or preparing for medical treatment, vitrification freezes eggs and embryos rapidly so they retain strong viability when you are ready.",
+                  "ctaLabel": "Explore freezing",
+                  "ctaHref": "/#freezing",
+                  "image": "/images/checker-freezing.jpg",
+                  "imageAlt": "Confident woman smiling near a sunlit window"
+                }
+              ]
+            }
+          }
+        },
+        "Testimonials": {
+          "variants": {
+            "IvfCentreTestimonials3": {
+              "title": "Families who started here",
+              "subtitle": "Rated 4.9 out of 5 across 280+ verified patient reviews",
+              "items": [
+                {
+                  "id": "t-1",
+                  "quote": "After two failed cycles elsewhere, we felt worn out. Here, our doctor actually slowed down, changed our protocol, and called us herself with every update. Our daughter turned one last week.",
+                  "authorName": "Hannah & David M.",
+                  "rating": 5
+                },
+                {
+                  "id": "t-2",
+                  "quote": "I froze my eggs at 33 and was terrified of the injections. The nurses walked me through the very first evening over video and checked in every morning. It felt calm from day one.",
+                  "authorName": "Priya K.",
+                  "rating": 5
+                },
+                {
+                  "id": "t-3",
+                  "quote": "No hidden charges, no sitting in a crowded waiting room for an hour. Everyone knew our names and treated us like people, not chart numbers.",
+                  "authorName": "Rachel & Tom B.",
+                  "rating": 5
+                }
+              ]
+            }
+          }
+        },
+        "Faq": {
+          "variants": {
+            "IvfCentreFaq3": {
+              "faqTitle": "Questions patients ask most",
+              "items": [
+                {
+                  "id": "faq-1",
+                  "question": "When should we book a fertility consultation?",
+                  "answer": "If you are under 35 and have been trying for 12 months, or 35 and older after 6 months, it is a good time to check in. You can also come in anytime if you have irregular cycles, PCOS, endometriosis, or want to freeze eggs."
+                },
+                {
+                  "id": "faq-2",
+                  "question": "How long does a typical IVF cycle take?",
+                  "answer": "From the start of ovarian stimulation to egg retrieval takes about 10 to 14 days. If we do genetic testing or a frozen embryo transfer, the transfer usually happens 3 to 4 weeks later so your body can rest first."
+                },
+                {
+                  "id": "faq-3",
+                  "question": "Do we need a referral from an OB-GYN?",
+                  "answer": "No referral is needed to book your first consultation. If your insurance requires one for coverage, our coordinator will let you know right after checking your benefits."
+                },
+                {
+                  "id": "faq-4",
+                  "question": "Will we see the same doctor throughout treatment?",
+                  "answer": "Yes. Your primary fertility specialist builds your plan, reviews your scans, and performs your egg retrieval and embryo transfer whenever possible."
+                }
+              ]
+            }
+          }
+        },
+        "Contact": {
+          "variants": {
+            "IvfCentreContact3": {
+              "bannerTitle": "Ready to talk through your options?",
+              "bannerSubtitle": "Book a calm, unhurried first visit with our fertility team—in clinic or by video.",
+              "bannerCtaLabel": "Schedule a consultation",
+              "bannerImage": "/images/cta-banner.jpg",
+              "bannerImageAlt": "Smiling pregnant woman holding her belly by a sunlit window",
+              "formEyebrow": "BOOK A VISIT",
+              "formTitle": "Request your appointment",
+              "formDescription": "Leave your details below and our care coordinator will reach out within one business day with available times.",
+              "namePlaceholder": "Your full name",
+              "emailPlaceholder": "Email address",
+              "phonePlaceholder": "Phone number",
+              "datePlaceholder": "Preferred visit week",
+              "messagePlaceholder": "Anything you would like our doctor to know (optional)",
+              "submitLabel": "Request Visit",
+              "successTitle": "We have received your request",
+              "successMessage": "Thank you for reaching out. Our patient coordinator will contact you shortly to confirm a convenient time.",
+              "resetLabel": "Send another inquiry"
+            }
+          }
+        },
+        "Stats": {
+          "variants": {
+            "IvfCentreStats3": {
+              "statsEyebrow": "Clinic outcomes",
+              "statsTitle": "Over 4,800 babies born with our care",
+              "highlights": [
+                {
+                  "id": "st-1",
+                  "value": "54%",
+                  "label": "Live birth rate per transfer",
+                  "sublabel": "all ages average"
+                },
+                {
+                  "id": "st-2",
+                  "value": "38%",
+                  "label": "Pregnancy rate after IUI",
+                  "sublabel": "first three cycles"
+                }
+              ],
+              "breakdownTitle": "Clinical pregnancy rate by patient age",
+              "breakdown": [
+                {
+                  "id": "br-1",
+                  "ageLabel": "Under 35",
+                  "percentage": 64
+                },
+                {
+                  "id": "br-2",
+                  "ageLabel": "Ages 35 – 37",
+                  "percentage": 52
+                },
+                {
+                  "id": "br-3",
+                  "ageLabel": "Ages 38 – 40",
+                  "percentage": 41
+                },
+                {
+                  "id": "br-4",
+                  "ageLabel": "Ages 41 – 42",
+                  "percentage": 26
+                },
+                {
+                  "id": "br-5",
+                  "ageLabel": "Donor egg cycles",
+                  "percentage": 71
+                }
+              ]
+            }
+          }
+        },
+        "Features": {
+          "variants": {
+            "IvfCentreFeatures3": {
+              "rows": [
+                {
+                  "id": "immune",
+                  "badge": "IMMUNE & IMPLANTATION",
+                  "title": "Looking deeper after repeat disappointments",
+                  "paragraphs": [
+                    "When healthy embryos do not implant, standard tests often miss subtle immune or uterine lining factors.",
+                    "We run targeted receptivity and immune panels so your next transfer happens in the best possible window."
+                  ],
+                  "ctaLabel": "Find out more",
+                  "ctaHref": "/#contact",
+                  "image": "/images/checker-immune.jpg",
+                  "imageAlt": "Doctor taking patient blood pressure in warm clinic room",
+                  "theme": "blush",
+                  "imagePosition": "right"
+                },
+                {
+                  "id": "freezing",
+                  "badge": "EGG & SPERM FREEZING",
+                  "title": "Preserve fertility on your own timeline",
+                  "paragraphs": [
+                    "Modern flash-freezing keeps eggs and sperm healthy for years without rushing big life decisions.",
+                    "A quick ovarian reserve check tells us your baseline in just one morning visit."
+                  ],
+                  "ctaLabel": "Find out more",
+                  "ctaHref": "/#contact",
+                  "image": "/images/checker-freezing.jpg",
+                  "imageAlt": "Smiling woman in cream linen shirt near sunlit window",
+                  "theme": "olive",
+                  "imagePosition": "left"
+                }
+              ]
+            }
+          }
+        },
+        "Cta": {
+          "variants": {
+            "IvfCentreCta3": {
+              "badge": "EGG DONATION",
+              "titlePrefix": "Give the",
+              "titleHighlight": "gift of family",
+              "description": "Our donor program connects intended parents with carefully screened, healthy donors in a private, respectful setting—with full medical and counseling support on both sides.",
+              "ctaLabel": "Learn more",
+              "ctaHref": "/#contact",
+              "image": "/images/egg-donation.jpg",
+              "imageAlt": "Happy parents laughing with their baby on a cream sofa"
+            }
+          }
+        }
+      }
+    }
+  },
+  "pages": {
+    "home": {
+      "components": [
+        {
+          "key": "Hero",
+          "component": "IvfCentreHero3"
+        },
+        {
+          "key": "AboutUs",
+          "component": "IvfCentreAboutUs3"
+        },
+        {
+          "key": "WhyChooseUs",
+          "component": "IvfCentreWhyChooseUs3"
+        },
+        {
+          "key": "Stats",
+          "component": "IvfCentreStats3"
+        },
+        {
+          "key": "Services",
+          "component": "IvfCentreServices3"
+        },
+        {
+          "key": "Features",
+          "component": "IvfCentreFeatures3"
+        },
+        {
+          "key": "Testimonials",
+          "component": "IvfCentreTestimonials3"
+        },
+        {
+          "key": "Cta",
+          "component": "IvfCentreCta3"
+        },
+        {
+          "key": "Faq",
+          "component": "IvfCentreFaq3"
+        },
+        {
+          "key": "Contact",
+          "component": "IvfCentreContact3"
+        }
+      ]
+    }
+  }
+}
