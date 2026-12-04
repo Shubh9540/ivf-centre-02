@@ -39,7 +39,7 @@
       "phoneHref": "tel:+10000000000",
       "email": "info@xyz.com",
       "emailHref": "mailto:info@xyz.com",
-      "quickLinksTitle": "Clinic",
+      "quickLinksTitle": "Quick Links",
       "quickLinks": [
         {
           "id": "fl-home",
