@@ -63,10 +63,10 @@ export function Footer({ data }: FooterProps) {
               {data.hours}
             </p>
 
-            <div className="pt-2 space-y-1">
+            <div className="pt-2 space-y-1.5">
               <a
                 href={data.phoneHref}
-                className="block font-display-title text-2xl text-[var(--color-heading)] hover:text-[var(--color-tertiary)] transition-colors"
+                className="block text-[15px] font-medium text-[var(--color-heading)] hover:text-[var(--color-tertiary)] transition-colors"
               >
                 {data.phone}
               </a>
